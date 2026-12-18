@@ -1,5 +1,6 @@
 <div align="center">
-
+<img src="Screen%20X/assets/icon.png" width="96" alt="<img width="2508" height="2508" alt="logo (2)" src="https://github.com/user-attachments/assets/2556d0df-dfc2-4252-bc24-af3e3ead1a78" />
+" />
 # SCREEN X
 
 **Lightweight Native Rust Screen Recorder, Phone Mirroring & Livestream Studio for Windows**  
